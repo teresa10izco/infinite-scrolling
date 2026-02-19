@@ -1,0 +1,78 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  /* Prevent default scroll */
+  touch-action: none;
+  /* Disables default touch actions like scroll/zoom */
+}
+
+/* Name Overlay Styles */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  /* Dark semi-transparent background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  /* Ensure on top */
+  font-family: 'Courier New', Courier, monospace;
+  touch-action: auto;
+  /* Re-enable touch for inputs */
+}
+
+.overlay-content {
+  text-align: center;
+  color: #fff;
+}
+
+.overlay-content h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+#nameInput {
+  padding: 10px;
+  font-size: 18px;
+  border: none;
+  border-bottom: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  outline: none;
+  text-align: center;
+  font-family: inherit;
+  width: 200px;
+}
+
+#nameInput::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+#startButton {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #fff;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  text-transform: uppercase;
+  transition: background 0.3s;
+}
+
+#startButton:hover {
+  background: #ccc;
+}
+
+canvas {
+  display: block;
+}
